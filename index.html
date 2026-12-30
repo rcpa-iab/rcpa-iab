@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RCPA i-SYSTEM | Institut Aminuddin Baki</title>
+<style>
+:root{--navy:#102d3e;--teal:#0d766e;--ink:#16313b;--muted:#597078;--line:#dce5e6;--bg:#f4f7f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #f2b84b;outline-offset:4px}.wrap{max-width:1160px;margin:auto;padding:0 26px}header{background:var(--navy);color:white;padding:20px 0}.brand{display:flex;align-items:center;gap:15px}.mark{display:grid;place-items:center;width:50px;height:50px;background:#b8f0dc;border-radius:15px;color:#133e42;font-size:24px;font-weight:800}.brand strong{font-size:20px;letter-spacing:.02em}.brand small{display:block;color:#adc7d0;font-size:12px}.hero{background:linear-gradient(120deg,#102d3e,#124f55);color:white;padding:49px 0 53px}.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.08;max-width:790px;letter-spacing:-.035em;margin:12px 0 18px}.hero p{max-width:720px;color:#cbe3e3;margin:0}.tag{font-size:12px;background:#d2f0e8;color:#174e4c;padding:5px 11px;border-radius:20px;display:inline-block;font-weight:700}.main{padding-top:30px;padding-bottom:40px}.main h2{font-size:23px;margin:0 0 4px}.intro{color:var(--muted);margin:0 0 22px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.role{text-align:left;border:1px solid var(--line);background:white;border-radius:16px;padding:22px;min-height:200px;display:flex;flex-direction:column;transition:transform .15s,border .15s;box-shadow:0 3px 10px #14353b08}.role:hover{transform:translateY(-3px);border-color:var(--teal)}.role .ico{background:#e1f3ef;border-radius:12px;padding:10px;font-size:22px;width:48px;height:48px;text-align:center}.role strong{font-size:19px;margin:14px 0 6px;color:var(--ink)}.role span.desc{color:var(--muted);font-size:14px;margin-bottom:17px}.role .go{margin-top:auto;color:var(--teal);font-weight:700;font-size:14px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;margin-top:20px}.panel h2{margin:10px 0 4px}.back,.action{border:0;background:var(--teal);color:white;border-radius:9px;padding:10px 16px;font-weight:700}.back{background:#e6f1ef;color:var(--teal)}.features{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.features li{background:var(--bg);padding:13px 16px;border-radius:9px}.notice{margin-top:22px;padding:16px;border-left:4px solid #deaa46;background:#fff5df;color:#674d19;border-radius:6px;font-size:14px}.flow{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 0}.flow span{font-size:13px;background:#e6f1ef;border-radius:8px;padding:8px 11px}.flow b{color:var(--teal);align-self:center}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px} [hidden]{display:none!important}@media(max-width:800px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:510px){.cards,.features{grid-template-columns:1fr}.wrap{padding:0 18px}.hero{padding:35px 0}.role{min-height:165px}}
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><div class="mark" aria-hidden="true">R</div><div><strong>RCPA i-SYSTEM</strong><small>Institut Aminuddin Baki · JPHEMK</small></div></div></header>
+<section class="hero"><div class="wrap"><span class="tag">PROTOTAIP V1 · Demonstrasi</span><h1>Runding Cara Pengurusan Asrama</h1><p>Portal bersepadu bagi diagnostik, runding cara, tindakan penambahbaikan dan pemantauan pengurusan asrama.</p></div></section>
+<main class="wrap main">
+<section id="home"><h2>Pilih peranan</h2><p class="intro">Terokai skop fungsi yang dicadangkan bagi setiap peranan.</p><div id="cards" class="cards"></div>
+<div class="panel"><h2>Aliran kerja RCPA</h2><div class="flow"><span>Pendaftaran</span><b>›</b><span>Diagnostik</span><b>›</b><span>Runding cara</span><b>›</b><span>Pelan tindakan</span><b>›</b><span>Pemantauan</span><b>›</b><span>Pelaporan</span></div></div></section>
+<section id="detail" class="panel" hidden aria-live="polite"><button class="back" id="back">← Kembali ke menu utama</button><h2 id="roleTitle" tabindex="-1"></h2><p id="roleDesc" class="intro"></p><h3>Fungsi yang dirancang</h3><ul id="features" class="features"></ul><div class="notice">Modul ini memaparkan skop fungsi sahaja. Log masuk, pengurusan rekod, kawalan akses dan penyimpanan data belum disambungkan.</div></section>
+<div class="notice"><strong>Versi demonstrasi:</strong> Pemilihan peranan bukan log masuk sebenar. Jangan masukkan maklumat murid, kata laluan atau data sulit. Pangkalan data dan pengesahan pengguna akan dibangunkan pada fasa seterusnya.</div>
+</main><footer><div class="wrap">RCPA i-SYSTEM · Prototaip untuk semakan dalaman · Bukan portal rasmi yang telah diluluskan</div></footer>
+<script>
+const roles=[
+{icon:"⚙",name:"Pentadbir",desc:"Mengurus pengguna, institusi, instrumen dan tetapan sistem.",features:["Daftar pengguna dan peranan","Daftar institusi dan zon","Tetapan instrumen diagnostik","Kawalan akses pengguna","Laporan keseluruhan"]},
+{icon:"✓",name:"Perunding",desc:"Melaksanakan diagnostik, semakan evidens dan runding cara.",features:["Senarai tugasan perunding","Instrumen diagnostik","Rekod dapatan dan evidens","Syor penambahbaikan","Laporan runding cara"]},
+{icon:"⌂",name:"Pengurusan Asrama",desc:"Melengkapkan penilaian kendiri dan tindakan susulan.",features:["Profil institusi","Penilaian kendiri","Muat naik evidens","Pelan tindakan penambahbaikan","Status kemajuan tindakan"]},
+{icon:"▤",name:"Urus Setia",desc:"Menyelaras pendaftaran, jadual dan pelaksanaan runding cara.",features:["Pendaftaran institusi","Jadual runding cara","Penugasan perunding","Pemantauan pelaksanaan","Penyelarasan laporan"]},
+{icon:"▥",name:"Pengurusan Tertinggi",desc:"Memantau risiko, kemajuan dan rumusan impak program.",features:["Dashboard eksekutif","Analisis mengikut negeri","Profil risiko asrama","Status tindakan susulan","Rumusan impak"]}
+];
+const home=document.getElementById("home"),detail=document.getElementById("detail"),cards=document.getElementById("cards");
+let activeButton=null;
+for(const role of roles){
+ const btn=document.createElement("button");btn.type="button";btn.className="role";
+ const icon=document.createElement("span");icon.className="ico";icon.setAttribute("aria-hidden","true");icon.textContent=role.icon;
+ const title=document.createElement("strong");title.textContent=role.name;
+ const desc=document.createElement("span");desc.className="desc";desc.textContent=role.desc;
+ const go=document.createElement("span");go.className="go";go.textContent="Lihat modul →";
+ btn.append(icon,title,desc,go);
+ btn.addEventListener("click",()=>{activeButton=btn;document.getElementById("roleTitle").textContent="Modul "+role.name;document.getElementById("roleDesc").textContent=role.desc;const list=document.getElementById("features");list.replaceChildren();role.features.forEach(f=>{const li=document.createElement("li");li.textContent=f;list.append(li)});home.hidden=true;detail.hidden=false;document.getElementById("roleTitle").focus();});
+ cards.append(btn);
+}
+document.getElementById("back").addEventListener("click",()=>{detail.hidden=true;home.hidden=false;activeButton?.focus()});
+</script>
+</body>
+</html>
